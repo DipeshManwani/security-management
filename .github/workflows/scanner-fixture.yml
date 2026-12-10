@@ -3,3 +3,4 @@
 # pull_request_target
 # checkout
 # ref: ${{ github.event.pull_request.head.sha }}
+# PR test: sensitive workflow path changed, but remains comments only.
