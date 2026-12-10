@@ -1,0 +1,5 @@
+# Synthetic, comment-only fixture for GitSafeOps rule ACTIONS-004.
+# Intentionally not a runnable GitHub Actions workflow; no code or secrets are executed.
+# pull_request_target
+# checkout
+# ref: ${{ github.event.pull_request.head.sha }}
